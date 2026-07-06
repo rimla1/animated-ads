@@ -1,0 +1,14 @@
+{
+  "name": "animated-ads",
+  "description": "Generate animated HTML5 ads from your app's branding and features.",
+  "owner": {
+    "name": "rimla1"
+  },
+  "plugins": [
+    {
+      "name": "animated-ads",
+      "source": "./",
+      "description": "Generate animated HTML5 ads from your app's branding and features — scaffold, scenario, and final ad in three commands."
+    }
+  ]
+}

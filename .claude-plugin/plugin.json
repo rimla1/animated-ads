@@ -1,0 +1,8 @@
+{
+  "name": "animated-ads",
+  "description": "Generate animated HTML5 ads from your app's branding and features — scaffold, scenario, and final ad in three commands.",
+  "version": "1.0.0",
+  "author": {
+    "name": "rimla1"
+  }
+}
